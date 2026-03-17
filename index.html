@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lavage Auto à Domicile - Paul Emery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:Poppins;
+margin:0;
+background:#f4fbff;
+}
+
+header{
+background:linear-gradient(135deg,#0077b6,#00b4d8);
+color:white;
+padding:60px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+}
+
+.hero{
+font-size:20px;
+margin-top:10px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+margin-bottom:30px;
+}
+
+h2{
+color:#0077b6;
+}
+
+input,select,textarea,button{
+width:100%;
+padding:12px;
+margin-top:10px;
+font-size:16px;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+button{
+background:#0096c7;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#0077b6;
+}
+
+.service{
+display:flex;
+justify-content:space-between;
+background:#e9f8ff;
+padding:15px;
+border-radius:8px;
+margin-top:10px;
+}
+
+.review{
+background:#f8fbff;
+padding:15px;
+border-radius:8px;
+margin-top:10px;
+}
+
+.call{
+display:inline-block;
+margin-top:20px;
+padding:15px 25px;
+background:#00b4d8;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-size:18px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#0077b6;
+color:white;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🚗 Lavage Auto à Domicile</h1>
+
+<p class="hero">
+Nettoyage intérieur voiture<br>
+Seulement <b>3,50 €</b>
+</p>
+
+<a class="call" href="tel:0616820089">
+📞 Appeler maintenant
+</a>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📅 Réserver un nettoyage</h2>
+
+<input id="name" placeholder="Votre nom">
+
+<input id="phone" placeholder="Téléphone">
+
+<input id="address" placeholder="Adresse">
+
+<select id="service">
+<option>Nettoyage intérieur voiture - 3,50 €</option>
+</select>
+
+<input id="date" type="date">
+
+<input id="time" type="time">
+
+<button onclick="book()">Réserver</button>
+
+</div>
+
+<div class="card">
+
+<h2>🚗 Nos services</h2>
+
+<div class="service">
+<span>Nettoyage intérieur voiture</span>
+<b>3,50 €</b>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>⭐ Avis clients</h2>
+
+<div class="review">
+⭐⭐⭐⭐⭐<br>
+Super nettoyage, voiture impeccable !
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐<br>
+Très professionnel et rapide.
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>📍 Zone d'intervention</h2>
+
+<iframe
+width="100%"
+height="300"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://maps.google.com/maps?q=11%20residence%20des%20verriers&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>Paul Emery</p>
+<p>📍 11 résidence des verriers</p>
+<p>📞 06 16 82 00 89</p>
+
+</footer>
+
+<script>
+
+function book(){
+
+const name=document.getElementById("name").value;
+const phone=document.getElementById("phone").value;
+const address=document.getElementById("address").value;
+const date=document.getElementById("date").value;
+const time=document.getElementById("time").value;
+
+if(name=="" || phone=="" || date==""){
+alert("Veuillez remplir les informations");
+return;
+}
+
+alert("Réservation envoyée 👍\n\nNous vous contacterons bientôt.");
+
+}
+
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
